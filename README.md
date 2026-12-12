@@ -28,6 +28,17 @@ UrbanKart is an interactive Sales Analysis Dashboard developed using Microsoft P
 - Sales Analysis
 - Business Insights
 
+ 📸 Dashboard Preview
+
+ 1. Overview
+![Overview](Screenshots/Overview.png)
+
+ 2. Sales Analysis
+![Sales Analysis](Screenshots/Sales-Analysis.png)
+
+ 3. Business Insights
+[Insights](Screenshots/Insights.png)
+
  💡 Key Learnings
 - Data cleaning and transformation.
 - Creating relationships between tables.
